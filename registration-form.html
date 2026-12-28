@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+
+    <h1>User Registration</h1>
+
+    <form action="/register" method="POST" enctype="multipart/form-data">
+
+        
+          مجموعة المعلومات الشخصية 
+<fieldset>
+    <legend>Personal Information</legend>
+
+    <div class="form-group">
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required minlength="3">
+    </div>
+
+    <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+    </div>
+
+    <div class="form-group">
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required minlength="8">
+    </div>
+
+    <div class="form-group">
+        <label for="confirm-password">Confirm Password:</label>
+        <input type="password" id="confirm-password" name="confirm-password" required>
+     </div>
+
+     <div class="form-group">
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required>
+     </div>
+       </fieldset>
+
+
+    
+       معلومات التواصل
+         <fieldset>
+            <legend>Contact Information</legend>
+            <div class="form-group"> 
+                <label for="phone"> Phone:</label>
+                <input Phone: type="tel", id="phone", pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+            </div> 
+
+            <div class="form-group"> 
+                <label for="address"> Address:</label>
+                <textarea id="address", rows="3", cols="40"></textarea>
+            </div> 
+
+         <div class="form-group">
+        <label for="city">City:</label>
+        <select id="city" name="city">
+            <option value="">-- Select City --</option>
+            <option value="gaza">Gaza</option>
+            <option value="khan-younis">Khan Younis</option>
+            <option value="rafah">Rafah</option>
+            <option value="deir-al-balah">Deir al-Balah</option>
+            <option value="jabalia">Jabalia</option>
+        </select>
+    </div>
+     </fieldset>
+
+      <fieldset>
+            <legend>Preferences</legend>
+
+<fieldset>
+    <legend>Preferences</legend>
+
+   
+    <div class="form-group">
+        <label>Gender:</label>
+        <div class="radio-group">
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+        </div>
+    </div>
+
+     حقل الاهتمامات 
+    <div class="form-group">
+        <label>Interests:</label>
+        <div class="checkbox-group">
+            <div class="checkbox-item">
+                <input type="checkbox" id="coding" name="interests" value="coding">
+                <label for="coding">Coding</label>
+            </div>
+            <div class="checkbox-item">
+                <input type="checkbox" id="design" name="interests" value="design">
+                <label for="design">Design</label>
+            </div>
+            <div class="checkbox-item">
+                <input type="checkbox" id="gaming" name="interests" value="gaming">
+                <label for="gaming">Gaming</label>
+            </div>
+            <div class="checkbox-item">
+                <input type="checkbox" id="reading" name="interests" value="reading">
+                <label for="reading">Reading</label>
+            </div>
+            <div class="checkbox-item">
+                <input type="checkbox" id="sports" name="interests" value="sports">
+                <label for="sports">Sports</label>
+            </div>
+        </div>
+    </div>
+
+     حقل مستوى المهارة 
+    <div class="form-group">
+        <label for="skill">Skill Level (1-10):</label>
+        <input type="range" id="skill" name="skill" min="1" max="10" value="5">
+    </div>
+</fieldset>
+
+
+       
+             حقل ملف الصورة الشخصية (يُفضل وضعه داخل المجموعات السابقة أو بشكل مستقل) 
+    <div class="form-group">
+        <label for="photo">Profile Picture:</label>
+        <input type="file" id="photo" name="photo" accept="C:\Users\HP\Downloads\1130192469031500023.jpg">
+    </div>
+
+     الشروط والأزرار
+    <fieldset>
+        <legend>Terms & Actions</legend>
+
+         مربع اختيار الشروط 
+        <div class="form-group checkbox-item">
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to the Terms and Conditions</label>
+        </div>
+
+         أزرار الإرسال وإعادة التعيين 
+        <div class="form-actions">
+            <button type="submit">Register</button>
+            <button type="reset">Clear Form</button>
+        </div>
+    </fieldset>
+
+    </form>
+
+</body>
+</html>

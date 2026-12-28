@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Feedback Survey</title>
+</head>
+<body>
+
+    <h1>Course Feedback Survey</h1>
+    <p>Your feedback helps us improve! Please fill out this survey.</p>
+
+    <form action="/submit-survey" method="POST">
+
+        
+        <!-- TODO 1: Student Information -->
+        
+        <fieldset>
+            <legend>Student Information</legend>
+            <p>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            </p>
+            <p>
+                <label for="student_id">Student ID:</label>
+                <input type="text" id="student_id" name="student_id" pattern="[0-9]{7,9}" title="7-9 digit student ID">
+            </p>
+            <p>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+            </p>
+            <p>
+                <label for="course">Course:</label>
+                <select id="course" name="course">
+                    <option value=""> Select a Course </option>
+                    <option value="web-development">Web Development</option>
+                    <option value="database-systems">Database Systems</option>
+                    <option value="software-engineering">Software Engineering</option>
+                </select>
+            </p>
+        </fieldset>
+
+        
+        <!-- TODO 2: Course Rating -->
+        
+        <fieldset>
+            <legend>Course Rating</legend>
+
+            <p>Overall Rating:</p>
+            <label><input type="radio" name="overall" value="excellent"> Excellent</label>
+            <label><input type="radio" name="overall" value="good"> Good</label>
+            <label><input type="radio" name="overall" value="average"> Average</label>
+            <label><input type="radio" name="overall" value="poor"> Poor</label>
+
+            <p>Instructor Rating:</p>
+            <label><input type="radio" name="instructor" value="excellent"> Excellent</label>
+            <label><input type="radio" name="instructor" value="good"> Good</label>
+            <label><input type="radio" name="instructor" value="average"> Average</label>
+            <label><input type="radio" name="instructor" value="poor"> Poor</label>
+
+            <p>Content Quality:</p>
+            <label><input type="radio" name="content" value="excellent"> Excellent</label>
+            <label><input type="radio" name="content" value="good"> Good</label>
+            <label><input type="radio" name="content" value="average"> Average</label>
+            <label><input type="radio" name="content" value="poor"> Poor</label>
+
+            <p>Difficulty Level:</p>
+            <label for="difficulty">Too Easy (1)  Very Hard (5)</label><br>
+            <input type="range" id="difficulty" name="difficulty" min="1" max="5" value="3">
+        </fieldset>
+
+        
+        <!-- TODO 3: Your Feedback -->
+        
+        <fieldset>
+            <legend>Your Feedback</legend>
+            <p>
+                <label for="liked">What did you like most?</label><br>
+                <textarea id="liked" name="liked" rows="4" cols="50" required></textarea>
+            </p>
+            <p>
+                <label for="improved">What can be improved?</label><br>
+                <textarea id="improved" name="improved" rows="4" cols="50"></textarea>
+            </p>
+            <p>Would you recommend this course?</p>
+            <label><input type="radio" name="recommend" value="yes"> Yes</label>
+            <label><input type="radio" name="recommend" value="no"> No</label>
+            <label><input type="radio" name="recommend" value="maybe"> Maybe</label>
+        </fieldset>
+
+        
+        <!-- TODO 4: Preferred Schedule -->
+        
+        <fieldset>
+            <legend>Preferred Schedule</legend>
+            <p>
+                <label for="preferred_time">Preferred time:</label>
+                <select id="preferred_time" name="preferred_time">
+                    <option value="morning">Morning</option>
+                    <option value="afternoon">Afternoon</option>
+                    <option value="evening">Evening</option>
+                </select>
+            </p>
+            <p>Preferred days:</p>
+            <label><input type="checkbox" name="preferred_days" value="sun"> Sun</label>
+            <label><input type="checkbox" name="preferred_days" value="mon"> Mon</label>
+            <label><input type="checkbox" name="preferred_days" value="tue"> Tue</label>
+            <label><input type="checkbox" name="preferred_days" value="wed"> Wed</label>
+            <label><input type="checkbox" name="preferred_days" value="thu"> Thu</label>
+        </fieldset>
+
+       
+        <!-- TODO 5: Submit and Reset Buttons -->
+        
+        <p>
+            <button type="submit">Submit Survey</button>
+            <button type="reset">Clear</button>
+        </p>
+
+    </form>
+
+</body>
+</html>
